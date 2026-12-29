@@ -182,7 +182,7 @@ and SEO potential. Then write 3 better alternatives.
 
 ## Want the full toolkit?
 
-These 20 prompts are a sample from the **[Content Creator's AI Toolkit](https://charliemorrison.lemonsqueezy.com/checkout/custom/d3f9ea94-8a53-470f-968b-f3d8ceb24074?signature=8737c6cd3a7ab7afca1d5fe8e558976f13ddac58be06ca28c74fba428d032b9d)** — which includes:
+These 20 prompts are a sample from the **[Content Creator's AI Toolkit](https://www.creem.io/payment/prod_1zdrdWOp20qOv1rwGB6ltY?metadata%5Bsrc%5D=gh-content-creator-prompts)** — which includes:
 
 - **125 AI prompts** across blog writing, social media, email marketing, video/podcast, and SEO/copywriting
 - **Interactive Headline Analyzer** — score your headlines for engagement and click potential
@@ -191,15 +191,15 @@ These 20 prompts are a sample from the **[Content Creator's AI Toolkit](https://
 - **10+ Content Frameworks** — AIDA, PAS, StoryBrand, Hook-Story-Offer, and more
 - **Monetization Guide** — complete playbook for turning content into revenue
 
-**[$15 — Get the Full Toolkit →](https://charliemorrison.lemonsqueezy.com/checkout/custom/d3f9ea94-8a53-470f-968b-f3d8ceb24074?signature=8737c6cd3a7ab7afca1d5fe8e558976f13ddac58be06ca28c74fba428d032b9d)**
+**[$15 — Get the Full Toolkit →](https://www.creem.io/payment/prod_1zdrdWOp20qOv1rwGB6ltY?metadata%5Bsrc%5D=gh-content-creator-prompts)**
 
 > 💸 **15% off** with code `GH15` at checkout.
 
 ### More AI toolkits
 
-- [AI Developer Toolkit](https://charliemorrison.lemonsqueezy.com/checkout/custom/f5dfc7d7-2d06-4550-970f-8c715dd05f48?signature=424e547c5d2dab672ebb46c0e9f6de2467c8a2bf2f0d64952cc7108a43b41df0) — 108 prompts for coding, debugging, architecture, DevOps ($19)
-- [Freelancer's AI Business Kit](https://charliemorrison.lemonsqueezy.com/checkout/custom/a68cd84a-7d2e-437c-b219-d1d3df0ffcb0?signature=69594f47c47ba1faee6786b13f68507f7f6f6ce4c9427c305a259fad727d39ea) — 80+ prompts, contracts, pricing calculator ($24)
-- [Social Media AI Mastery](https://charliemorrison.lemonsqueezy.com/checkout/custom/6ad32981-0524-4fb9-a98a-05639f3508ba?signature=a189206c1516b4f55c48c6584a72832bd692d334e79dbb916a990161cd6b68f7) — Platform strategies, engagement, growth ($17)
+- [AI Developer Toolkit](https://www.creem.io/payment/prod_5TQ2M05hAbiXGJmZnaI0tr?metadata%5Bsrc%5D=gh-content-creator-prompts) — 108 prompts for coding, debugging, architecture, DevOps ($19)
+- [Freelancer's AI Business Kit](https://www.creem.io/payment/prod_1vyHq71btx24wxGfstM5LL?metadata%5Bsrc%5D=gh-content-creator-prompts) — 80+ prompts, contracts, pricing calculator ($24)
+- [Social Media AI Mastery](https://www.creem.io/payment/prod_7c3me7WMgso3gin6xjPGd8?metadata%5Bsrc%5D=gh-content-creator-prompts) — Platform strategies, engagement, growth ($17)
 
 Browse all products: [charliemorrison.dev](https://charliemorrison.dev)
 
